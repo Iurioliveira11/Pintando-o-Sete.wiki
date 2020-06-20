@@ -1,1 +1,1 @@
-[https://github.com/Iurioliveira11/Pintando-o-Sete/wiki](Página principal)
+[Página principal](https://github.com/Iurioliveira11/Pintando-o-Sete/wiki)
