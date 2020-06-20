@@ -4,4 +4,4 @@
 
 [Modernismo](https://github.com/Iurioliveira11/Pintando-o-Sete/wiki/Modernismo)
 
-[Modernismo](https://github.com/Iurioliveira11/Pintando-o-Sete/wiki/Modernismo)
+[Renascimento](https://github.com/Iurioliveira11/Pintando-o-Sete/wiki/Renascimento)
